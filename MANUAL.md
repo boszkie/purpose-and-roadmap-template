@@ -66,7 +66,7 @@ For each **Concrete Steps**, starting with the most important one, think about t
 
 - **Metrics**: a concrete way to test whether you have delivered the step. Similar to the [Definition of Done](https://www.scrum.org/resources/what-definition-done), it is meant to create agreement about how to decide when a step has been delivered.
 
-- **Stakeholders**: who do you need to involve? This will help you to clarify the value and how the result of the step is perceived. It will also help you to invite the right people to brainstorm sessions, planning sessions and reviews.
+- **Stakeholders**: who do you need to involve? Knowing who is involved will help you to clarify the value and how the result of the step is perceived. It will also help you to invite the right people to brainstorm sessions, planning sessions and reviews.
 
 All these five things will help you think deeper about your **Concrete Steps**, so don't be surprised if you end up tweaking them, changing some, merging others and even discarding a few along the way.
 

@@ -1,6 +1,6 @@
 # Purpose & Roadmap Template
 
-![Purpose & Roadmap](Purpose&Roadmap_v2.0.png)
+![Purpose & Roadmap](purpose_and_roadmap_template_v1.0.png)
 
 A Purpose & Roadmap template to help you help you define your **Team Purpose** and help you manage your long term strategy. 
 
@@ -10,9 +10,10 @@ It will help you to create focus and alignment in your team, bringing them toget
 The template is available in the following formats:
 
 - a [Mural template](https://app.mural.co/template/c39babb8-7d6a-4100-96f0-20d85fc7b69b/39b1b601-583f-4df9-a29b-d1f6a1d3fed2) you can open and save to your own Mural workspace,
-- a [Miro](Purpose&Roadmap_v2.0.rtb) template you can upload to your Miro workspace,
-- a [pdf](Purpose&Roadmap_v2.0.pdf) for your printing purposes,
-- a [png](Purpose&Roadmap_v2.0.png) image file.
+- a [pdf](purpose_and_roadmap_template_v1.0.pdf) for your printing purposes,
+- a [pdf with instructions](purpose_and_roadmap_template_with_instructions_v1.0.pdf),
+- a [png](purpose_and_roadmap_template_v1.0.png) image file.
+- a [png with instructions](purpose_and_roadmap_template_with_instructions_v1.0.png).
 
 The template should be useful for any kind of team, whether you are doing Scrum or Kanban, XP or not using any framework at all. In fact I've even used it to brainstorm home projects and a new company.
 
@@ -20,7 +21,7 @@ For every step use whatever approach fits your team to craft the item. This coul
 
 Note that all the information you collect in the template is only the best guess you can make based on the information you have right now. It is important to keep revisiting the template as you discover more information.
 
-Note that you can use this template together with the [Sprint Planning template](https://github.com/ScrumFacilitators/sprint-planning-template), to translate your Purpose & Roadmap into an effective plan for your sprint.
+Note that you can use this template together with the [Work Planning template](https://github.com/boszkie/work-planning-template), to translate your Purpose & Roadmap into an effective plan for your work.
 
 ## Manual
 Check the separate [manual](MANUAL.md) file.
